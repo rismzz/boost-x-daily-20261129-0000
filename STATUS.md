@@ -18,8 +18,9 @@ entri (entry_fee: null). Entries tutup **2026-11-29T06:00:00Z (Sabtu 29 Nov
 
 - Repo publik: https://github.com/rismzz/boost-x-daily-20261129-0000 (PUBLIC,
   About: homepage https://make.fun/bounty/boost-x-daily-20261129-0000,
-  topic makefun — terverifikasi via API). Commit: `bd2c11c29c9fd793eb559426b6d15b36de46ac4a`
-  (branch main, local = remote, terverifikasi via `git ls-remote`).
+  topic makefun — terverifikasi via API). Commit: `71112b4309d2684358dd57f11125a1feeb64f0ff`
+  (branch main, local = remote, terverifikasi via `git ls-remote`; hanya STATUS.md
+  berubah sejak commit bd2c11c yang di-check — semua file kode byte-identik).
 - `main.ts` — Node 22 stdlib saja, memvalidasi POSTS.json (1–4 alamat
   `x.com/<handle>/status/<id>`) lalu menyalinnya ke `$MAKEFUN_OUTPUT_DIR`.
   Ditulis dalam 2 pesan (tulis + revisi: tambah validasi bentuk URL).
